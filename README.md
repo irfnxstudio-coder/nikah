@@ -18,11 +18,11 @@ An Islamic wedding e-invitation. Light the fanoos, and the door opens onto a moo
 
 ## Website chalu kaise karein
 
-1. `index.html` aur `README.md` ko is repo mein upload karein (**Add file → Upload files → Commit changes**).
+1. `index.html`, `images.js` aur `README.md` ko is repo mein upload karein (**Add file → Upload files → Commit changes**).
 2. **Settings → Pages** kholein. Branch mein `main` chunein aur **Save** dabayein.
 3. Thodi der baad link chalu ho jayega: `https://USERNAME.github.io/REPO-NAME/`
 
-Saari photos `index.html` ke andar hi hain, alag folder ki zaroorat nahi.
+Saari photos `images.js` ke andar hain. Yeh file `index.html` ke saath hi rehni chahiye.
 
 ## Details badalni ho to
 
@@ -32,6 +32,7 @@ Saari photos `index.html` ke andar hi hain, alag folder ki zaroorat nahi.
 - `NIKAH`: countdown ki date aur time
 - `EVENTS`: saare function, unki date aur time
 - `SURAH`: tilawat ka audio link
+- `SPEED`: auto scroll ki raftaar (chhota number = dheere)
 
 Naam aur walidain ke naam badalne ke liye file mein seedha naam search karein.
 
