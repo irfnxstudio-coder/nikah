@@ -1,6 +1,6 @@
 # Adv. Sarfraz Ahmed weds Ishrat Jahan 🌙
 
-An Islamic wedding e-invitation. Light the fanoos, and the door opens onto a moonlit courtyard that turns from night to dawn as you scroll.
+An Islamic wedding e-invitation. Light the fanoos, and the door opens onto an emerald and gold nikah card.
 
 ## Programme
 
@@ -18,11 +18,11 @@ An Islamic wedding e-invitation. Light the fanoos, and the door opens onto a moo
 
 ## Website chalu kaise karein
 
-1. `index.html`, `images.js` aur `README.md` ko is repo mein upload karein (**Add file → Upload files → Commit changes**).
+1. `index.html`, `images.js`, `card.js` aur `README.md` ko is repo mein upload karein (**Add file → Upload files → Commit changes**).
 2. **Settings → Pages** kholein. Branch mein `main` chunein aur **Save** dabayein.
 3. Thodi der baad link chalu ho jayega: `https://USERNAME.github.io/REPO-NAME/`
 
-Saari photos `images.js` ke andar hain. Yeh file `index.html` ke saath hi rehni chahiye.
+Saari photos `images.js` aur `card.js` ke andar hain. Yeh files `index.html` ke saath hi rehni chahiye.
 
 ## Details badalni ho to
 

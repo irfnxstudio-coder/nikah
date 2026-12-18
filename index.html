@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Sarfraz weds Ishrat</title>
-<meta name="claude:search" content="An animated Islamic wedding e-invitation. Guests light a pierced brass lantern, a carved door opens onto a mosque courtyard with a reflecting pool, and scrolling turns night into dawn through the ayah, countdown, programme and duas. Also called a nikah card, shaadi card or digital wedding invite.">
+<meta name="claude:search" content="An animated Islamic wedding e-invitation. Guests light a pierced brass lantern, a carved door opens onto an emerald and gold card with a mosque, palms and white flowers, and the page scrolls by itself through the ayah, countdown, programme and duas. Also called a nikah card, shaadi card or digital wedding invite.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Adv. Sarfraz Ahmed weds Ishrat Jahan. Nikah: Monday, 15 March 2027, 8:00 PM, after Isha.">
-<meta name="theme-color" content="#071a26">
+<meta name="theme-color" content="#03251b">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Amiri:wght@400;700&family=El+Messiri:wght@500;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap">
 <style>
 :root{color-scheme:light;--night:#071a26;--teal:#0a4650;--iv:#fbf0df;--ink:#2b1418;--rose:#a3142f;--gold:#f0c878}
@@ -24,11 +24,11 @@ a,button{font:inherit;color:inherit}svg{display:block}
 </style>
 </head>
 <body class="shut">
-<canvas id="scene" aria-hidden="true"></canvas>
+<canvas id="scene" hidden></canvas><div id="bg" aria-hidden="true"></div>
 
 <style>
-#gate{position:fixed;inset:0;z-index:20;border:0;padding:0;background:none;width:100%;cursor:pointer;overflow:hidden;transition:opacity 1s 3.6s}
-#box{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);transform-origin:50% 64%;perspective:1500px;perspective-origin:50% 55%;transition:transform 3.2s 1.5s cubic-bezier(.55,0,.6,1)}
+#gate{position:fixed;inset:0;z-index:20;border:0;padding:0;background:none;width:100%;cursor:pointer;overflow:hidden;transition:opacity .8s 2.2s}
+#box{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);transform-origin:50% 64%;perspective:1500px;perspective-origin:50% 55%;transition:transform 2.3s .9s cubic-bezier(.55,0,.6,1)}
 #box img{position:absolute;display:block}
 #box .full{inset:0;width:100%;height:100%}
 #dk{transition:opacity 1.9s}
@@ -47,7 +47,7 @@ a,button{font:inherit;color:inherit}svg{display:block}
 
 <style>
 main{position:relative}
-#hero{height:100vh;height:100svh;min-height:540px;position:relative;text-align:center;color:#fff;transition:opacity 1.6s 2.2s}
+#hero{height:100vh;height:100svh;min-height:540px;position:relative;text-align:center;color:#fff;transition:opacity 1.2s 1.2s}
 .shut #hero{opacity:0}
 #hero .t{padding:clamp(10px,2.6vh,28px) 14px 0;text-shadow:0 2px 14px #04121ccc}
 #hero .u{font:500 clamp(21px,3.5vh,36px)/2 "Noto Nastaliq Urdu",Amiri,serif;direction:rtl;color:var(--gold)}
@@ -61,8 +61,7 @@ main{position:relative}
 </style>
 <main>
 <section id="hero">
-  <div class="t"><p class="u" lang="ur">سرفراز احمد و عشرت جہاں</p><h1><span>Adv. Sarfraz Ahmed</span> <i>weds</i> <span>Ishrat Jahan</span></h1></div>
-  <p id="say" aria-live="polite"><b>Monday, 15 March 2027</b><span id="hint">Touch the pool gently, the moon is resting in it</span></p>
+  <div id="hc"><div id="ct"><span class="ar" lang="ar">نكاح مبارك</span><span class="cu" lang="ur">سرفراز احمد و عشرت جہاں</span><h1><b>Adv. Sarfraz Ahmed</b> <i>weds</i> <b>Ishrat Jahan</b></h1><em>Monday, 15 March 2027</em></div></div>
 </section>
 
 <style>
@@ -89,7 +88,7 @@ small{font-size:15px}
 </div></section>
 
 <style>
-#count{--c:#0a3a46;color:#fff6e6}
+#count{--c:#04311f}
 #count .b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 40px;align-items:center;text-align:left}
 #count svg.mo{width:min(100%,260px);margin:auto;overflow:visible;filter:drop-shadow(0 0 26px #ffe6b066)}
 #days{font:600 clamp(80px,17vw,132px)/1 "El Messiri",serif;color:var(--gold)}
@@ -116,7 +115,7 @@ small{font-size:15px}
 </style>
 <section id="prog" class="pan"><div class="b">
   <h2>The blessed days</h2>
-  <svg id="road" viewBox="0 0 600 170" role="img" aria-label="The barat travels from Bari Lakri to Satuwa"><path d="M70 92C150 130 210 40 300 78S450 120 530 92" fill="none" stroke="#c79a6b" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/><g id="ends"></g><g id="go"><path d="M0-34V-22M-6-22H6L11-10H-11ZM-11-10H11L13 4 7 15H-7L-13 4Z" fill="#b5823c" stroke="#7b5222" stroke-width="1.5"/><path d="M-7-7H7L8 4 4 11H-4L-8 4Z" fill="#ffd27f"/></g><g font-family="El Messiri,serif" font-weight="600" font-size="30" fill="#2b1418" text-anchor="middle"><text x="76" y="156">Bari Lakri</text><text x="530" y="156">Satuwa</text></g></svg>
+  <svg id="road" viewBox="0 0 600 170" role="img" aria-label="The barat travels from Bari Lakri to Satuwa"><path d="M70 92C150 130 210 40 300 78S450 120 530 92" fill="none" stroke="#e3b968" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/><g id="ends"></g><g id="go"><path d="M0-34V-22M-6-22H6L11-10H-11ZM-11-10H11L13 4 7 15H-7L-13 4Z" fill="#b5823c" stroke="#7b5222" stroke-width="1.5"/><path d="M-7-7H7L8 4 4 11H-4L-8 4Z" fill="#ffd27f"/></g><g font-family="El Messiri,serif" font-weight="600" font-size="30" fill="#f6ead2" text-anchor="middle"><text x="76" y="156">Bari Lakri</text><text x="530" y="156">Satuwa</text></g></svg>
   <ol id="ev"></ol>
 </div></section>
 
@@ -134,8 +133,8 @@ footer{margin-top:clamp(90px,50vh,460px);background:#0a3a46;color:#fff6e6;text-a
 footer button{background:none;border:0;text-decoration:underline;text-underline-offset:5px;min-height:44px;cursor:pointer}footer small{display:block}
 #nav{position:fixed;z-index:10;bottom:max(12px,env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);display:flex;background:#071a26f2;color:#fff6e6;border:1px solid #f0c87899;border-radius:99px;padding:4px;max-width:calc(100% - 16px)}
 #nav a,#nav button{display:grid;place-items:center;min-height:44px;padding:0 clamp(9px,2.8vw,18px);font-size:16px;text-decoration:none;border:0;background:none;border-radius:99px;cursor:pointer;white-space:nowrap}
-#nav button{background:var(--rose)}#nav{transition:opacity .8s 4s}.shut #nav{visibility:hidden;opacity:0}
-#auto{position:fixed;z-index:10;right:12px;bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 62px);min-height:44px;padding:0 16px;border-radius:99px;border:1px solid #f0c87899;background:#071a26e6;color:#fff6e6;font-size:15px;cursor:pointer;transition:opacity .8s 4s}
+#nav button{background:var(--rose)}#nav{transition:opacity .8s 2.6s}.shut #nav{visibility:hidden;opacity:0}
+#auto{position:fixed;z-index:10;right:12px;bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 62px);min-height:44px;padding:0 16px;border-radius:99px;border:1px solid #f0c87899;background:#071a26e6;color:#fff6e6;font-size:15px;cursor:pointer;transition:opacity .8s 2.6s}
 .shut #auto{visibility:hidden;opacity:0}
 </style>
 <section id="dua" class="pan"><div class="b">
@@ -151,11 +150,40 @@ footer button{background:none;border:0;text-decoration:underline;text-underline-
 </div></section>
 <footer><h2>Jazakum Allahu khayran</h2><p>Your presence and your duas are the greatest gift.</p><button id="again">Close the door and open it again</button><small>Recitation: Mishary Rashid Alafasy, from everyayah.com</small></footer>
 </main>
+<style>
+#scene{display:none}
+#bg{position:fixed;inset:0;height:100vh;height:100lvh;z-index:-1;background:#04311f var(--card) 50% 0/100% 100% no-repeat}
+#bg i{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffe9b0;box-shadow:0 0 9px 3px #ffd97a99;opacity:0;animation:ch 4.5s ease-in-out infinite}
+@keyframes ch{50%{opacity:1}}
+#hero{height:100vh;height:100lvh;min-height:0}
+#hc{position:absolute;left:50%;top:0;height:100%;width:100vw;transform:translateX(-50%);container-type:inline-size;color:#f8ecd0}
+@media(min-aspect-ratio:57/100){#hc{width:50vh;width:50lvh}#bg{background-size:auto 100%;background-repeat:repeat-x}#bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#021a11f2,#021a1199 calc(50% - 26vh),#0000 calc(50% - 25vh),#0000 calc(50% + 25vh),#021a1199 calc(50% + 26vh),#021a11f2)}}
+#ct{position:absolute;left:18%;right:18%;top:32%;height:38%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#ct .ar{font-size:9.6cqw;line-height:1.35;color:#f3d692}#ct .cu{font:500 5cqw/2.2 "Noto Nastaliq Urdu",serif;direction:rtl;color:#f3d692}
+#hero #ct h1{font-size:7cqw;line-height:1.2;text-shadow:0 2px 8px #0008}#ct h1 b{display:block;font-weight:600;white-space:nowrap}#hero #ct h1 i{display:block;font:500 4.4cqw/1.5 "Alegreya Sans",sans-serif;padding:0;color:#f3d692}
+#ct em{font:500 4.7cqw/1.3 "Alegreya Sans",sans-serif;margin-top:2.4cqw;color:#f3d692}
+.pan{filter:drop-shadow(0 14px 26px #000c)}
+:root{--iv:#04311f;--ink:#f6ead2;--rose:#f0cf86;--teal:#0b5a43}
+body{color:var(--ink)}
+.pan{margin-top:clamp(56px,13vh,120px)}.pan>.hem{display:none}
+.pan>.b{border:solid transparent;border-width:0 clamp(20px,4.4vw,32px) clamp(20px,4.4vw,32px);border-image:var(--card) 103 round;padding:8px clamp(14px,5vw,52px) 0}
+.pan .foot{display:block;width:calc(100% + 2*clamp(14px,5vw,52px));max-width:none;margin:26px calc(-1*clamp(14px,5vw,52px)) 0;-webkit-mask:linear-gradient(#0000,#000 18%);mask:linear-gradient(#0000,#000 18%)}
+#count .foot{grid-column:1/-1}
+.crest{display:block;width:min(100%,430px);margin:-14px auto 6px;-webkit-mask:radial-gradient(52% 60% at 50% 45%,#000 70%,#0000);mask:radial-gradient(52% 60% at 50% 45%,#000 70%,#0000)}
+.btn,#nav button{background:linear-gradient(#f3d692,#cf9c45);color:#2a1a05}
+#nav,#auto{background:#03251bf2;color:#f6ead2}footer{background:#032a20;color:#f6ead2;margin-top:clamp(60px,26vh,240px)}footer h2{color:#f0cf86}
+input,textarea,fieldset span{background:#fffaf0;color:#1c2a22;border-color:#cf9c45}fieldset :checked+span{background:#cf9c45;border-color:#f3d692;color:#1f1404}
+h2,h3{color:#f0cf86}#prog li{border-color:#cf9c4566}
+#prog li.big{background:linear-gradient(150deg,#f5dc9f,#cf9c45);color:#23160a}#prog li.big b,#prog li.big h3{color:#4d1220}
+:focus-visible{outline-color:#fff3d4}
+#pet i{background:linear-gradient(140deg,#fff,#eadfc8)!important}#auto{bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 60px)}
+</style>
 <nav id="nav"><a href="#dawat">Dawat</a><a href="#prog">Programme</a><a href="#dua">Duas</a><button id="snd">Play surah</button></nav>
 <button id="auto">Stop scroll</button>
 <div id="pet" aria-hidden="true"></div>
 
 <script src="images.js"></script>
+<script src="card.js"></script>
 <script>
 {
 /* ========= CHANGE DETAILS HERE ========= */
@@ -172,13 +200,15 @@ const EVENTS=[   // day, name, time shown, note, start (only when the time is fi
  ['2027-03-16','Barat returns','6:00 AM','','06:00',2],
  ['2027-03-19','Walima','','']];
 /* ======================================= */
-const IMG=window.NIKAH_IMAGES;
+const IMG=window.NIKAH_IMAGES,CARD=window.NIKAH_CARD;
+document.documentElement.style.setProperty('--card',`url(${CARD.full})`);document.getElementById('bg').innerHTML=[[50,8],[50,27],[14,21],[86,22],[10,46],[91,55],[12,66],[89,72],[27,82],[72,85],[50,74],[20,93],[81,94],[33,34],[68,33]].map(([x,y],i)=>`<i style="left:${x}%;top:${y}%;animation-delay:-${(i*1.37)%4.5}s"></i>`).join('');
+document.querySelectorAll('.pan>.b').forEach(b=>b.insertAdjacentHTML('beforeend',`<img class="foot" alt="" src="${CARD.foot}">`));document.querySelector('#dawat .b').insertAdjacentHTML('afterbegin',`<img class="crest" alt="" src="${CARD.crest}">`);
 const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches,tz='Asia/Kolkata';
 const fd=(d,o)=>new Intl.DateTimeFormat('en-IN',{timeZone:tz,...o}).format(new Date(d));
 
 /* panels: arch top and tiled hem */
 const pt=(r,a)=>(r*Math.cos(a)).toFixed(1)+','+(r*Math.sin(a)).toFixed(1),star=(R,r,o=0)=>Array.from({length:16},(_,i)=>pt(i%2?r:R,o+i*Math.PI/8)).join(' ');
-document.querySelectorAll('.pan').forEach((p,i)=>{const dark=p.id=='count',c=dark?'#0a3a46':'#fbf0df';
+document.querySelectorAll('.pan').forEach((p,i)=>{const dark=p.id=='count',c=dark?'#04311f':'#04311f';
  p.insertAdjacentHTML('afterbegin',`<svg class="cap" viewBox="0 0 800 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 130V96C60 92 92 74 120 70 190 66 220 46 262 42 320 38 372 22 400 2 428 22 480 38 538 42 580 46 610 66 680 70 708 74 740 92 800 96V130Z" fill="${c}"/><path d="M10 130V104C66 100 96 82 124 78 194 74 224 54 266 50 324 46 374 30 400 12 426 30 476 46 534 50 576 54 606 74 676 78 704 82 734 100 790 104V130" fill="none" stroke="#c9993f" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`);
  p.insertAdjacentHTML('beforeend',`<svg class="hem" aria-hidden="true"><defs><pattern id="g${i}" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#f3e3cb"/><g transform="translate(30 30)"><polygon points="${star(29.5,22.5)}" fill="#0f6f78"/><polygon points="${star(18,13.8,Math.PI/8)}" fill="#0a2f45"/><polygon points="${star(9,5)}" fill="#e3b35c"/></g>${[[0,0],[60,0],[0,60],[60,60]].map(q=>`<circle cx="${q[0]}" cy="${q[1]}" r="7" fill="#a3142f"/>`).join('')}</pattern></defs><rect width="100%" height="60" fill="url(#g${i})"/></svg>`)});
 
@@ -203,18 +233,14 @@ const pick=async()=>{const k=tall()?'tall':'wide',q=IMG[k];
  const c=Math.min(devicePixelRatio||1,k=='tall'?2:1.25);cv.width=cv.clientWidth*c;cv.height=cv.clientHeight*c;
  if(k==kind)return;kind=k;$('dk').src=q.dark;$('fr').src=q.frame;
  for(const[e,s,r]of[['lf',q.left,q.lr],['rt',q.right,q.rr]]){const m=$(e);m.src=s;m.style.cssText=`left:${r[0]}%;top:${r[1]}%;width:${r[2]}%;height:${r[3]}%`}
- if(!gl){cv.style.backgroundImage=`url(${q.night})`;return}
+ if(!gl)return;
  const im=await Promise.all([load(q.night),load(q.dawn)]);if(kind!=k)return;
  im.forEach((x,i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tex[i]??=gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,x);for(const[p,v]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,p,v)});ready=1;draw(performance.now())};
 const now=()=>performance.now()/1e3;
 const draw=()=>{if(!ready)return;gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(U.R,cv.width,cv.height);gl.uniform1f(U.T,now());gl.uniform1f(U.M,mixv);gl.uniform1f(U.S,ASP[kind]);const k=new Float32Array(24);rip.forEach((r,i)=>k.set([r[0],r[1],r[2],1],i*4));gl.uniform4fv(U.K,k);gl.drawArrays(gl.TRIANGLES,0,3)};
 const aim=()=>{const m=document.documentElement.scrollHeight-innerHeight,p=m>0?scrollY/m:0;return Math.min(1,Math.max(0,(p-.12)/.72))};
 let last=0;const loop=t=>{requestAnimationFrame(loop);if(document.hidden||t-last<30)return;last=t;mixv+=(aim()-mixv)*.12;if(!still||Math.abs(aim()-mixv)>.002||rip.length)draw()};
-init();pick().catch(()=>{});addEventListener('resize',()=>{pick().then(draw).catch(()=>{})});requestAnimationFrame(loop);
-const SAY=['Subhan Allah, the moon is dancing','Softly, let it rest again','The courtyard lamps are watching you'];let n=0;
-const drop=e=>{if(!kind)return;const r=cv.getBoundingClientRect(),S=ASP[kind],a=r.width/r.height;let x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;if(a<S)x=.5+(x-.5)*a/S;else y=.5+(y-.5)*S/a;const v=y-.635;if(v<.03)return;const d=1.73/(v*1.1),X=(x-.5)*1.1*S*d;if(Math.abs(X)>3.1||d>48)return;rip.push([X,d,now()]);if(rip.length>6)rip.shift();$('hint').textContent=SAY[n++%3]};
-$('hero').addEventListener('pointerdown',drop);
-
+pick().catch(()=>{});addEventListener('resize',()=>{pick().then(draw).catch(()=>{})});requestAnimationFrame(loop);
 /* surah */
 const au=new Audio;au.preload='none';let si=0,want=false;
 const lab=()=>$('snd').textContent=au.paused?'Play surah':'Pause';
@@ -224,7 +250,7 @@ au.onended=()=>{want=false;lab()};au.onpause=lab;
 $('snd').onclick=()=>{if(au.paused){if(si&&au.error){si=0;au.src=SURAH[0]}play()}else{want=false;au.pause()}};
 
 /* auto scroll: starts after the door opens, waits while a guest touches or types, then carries on */
-const SPEED=48; // pixels per second
+const SPEED=130; // pixels per second
 let run=false,hold=0,pos=0,was=0;
 const alab=()=>$('auto').textContent=run?'Stop scroll':'Auto scroll';
 const wait=ms=>hold=Math.max(hold,performance.now()+ms);
@@ -232,14 +258,14 @@ const roll=t=>{requestAnimationFrame(roll);const dt=Math.min(.05,(t-was)/1e3);wa
  if(t<hold||$('f').contains(document.activeElement)){pos=scrollY;return}
  if(Math.abs(scrollY-pos)>4)pos=scrollY;
  const end=document.documentElement.scrollHeight-innerHeight;pos=Math.min(end,pos+SPEED*dt);scrollTo({top:pos,behavior:'instant'});if(pos>=end-1){run=false;alab()}};
-for(const e of['wheel','touchstart','touchmove','pointerdown','keydown'])addEventListener(e,x=>{if(x.target!==$('auto'))wait(4500)},{passive:true});
+for(const e of['wheel','touchstart','touchmove','pointerdown','keydown'])addEventListener(e,x=>{if(x.target!==$('auto'))wait(2200)},{passive:true});
 $('auto').onclick=()=>{run=!run;if(run){hold=0;document.activeElement?.blur?.();if(scrollY>=document.documentElement.scrollHeight-innerHeight-4)scrollTo({top:0,behavior:'instant'});pos=scrollY}alab()};
 const startRoll=()=>{if(still)return alab();run=true;hold=0;pos=scrollY;alab()};
 
 /* door */
 const g=$('gate');let opened=false,tm=[];
 const petals=()=>{if(still)return;$('pet').innerHTML=Array.from({length:22},()=>`<i style="left:${Math.random()*100}%;--dx:${(Math.random()*160-80)|0}px;animation-duration:${6+Math.random()*6}s;animation-delay:${Math.random()*4}s;scale:${.6+Math.random()*.7}"></i>`).join('')};
-const enter=q=>{if(opened)return;opened=true;const k=(f,t)=>tm.push(setTimeout(f,q||still?0:t));g.classList.add('lit');k(()=>{g.classList.add('open');document.body.classList.remove('shut');petals()},2300);k(()=>{g.classList.add('gone');if(!q){startRoll();wait(2500)}else{run=false;alab()}},7100)}
+const enter=q=>{if(opened)return;opened=true;const k=(f,t)=>tm.push(setTimeout(f,q||still?0:t));g.classList.add('lit');k(()=>{g.classList.add('open');document.body.classList.remove('shut');petals()},1700);k(()=>{g.classList.add('gone');if(!q){startRoll();wait(2400)}else{run=false;alab()}},4900)}
 requestAnimationFrame(roll);
 g.onclick=()=>{if(!opened)play();enter()};
 $('again').onclick=()=>{tm.forEach(clearTimeout);tm=[];run=false;scrollTo({top:0,behavior:'instant'});au.pause();au.currentTime=0;g.classList.remove('gone');g.getBoundingClientRect();g.classList.remove('open','lit');opened=false;document.body.classList.add('shut');g.focus()};
